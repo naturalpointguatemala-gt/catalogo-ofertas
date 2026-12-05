@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-05T16:53:39.2506328Z",
+    "generatedAt":  "2026-12-05T16:59:22.8298737Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS. OFERTA",
@@ -412,6 +412,11 @@
                        "src":  "images/ESPIRULINA OFERTA.jpeg"
                    },
                    {
+                       "name":  "EXFOLIANTE DR MELAXIN  200ML OFERTA",
+                       "folder":  "General",
+                       "src":  "images/EXFOLIANTE DR MELAXIN  200ML OFERTA.jpeg"
+                   },
+                   {
                        "name":  "FENOGRECO OFERTA",
                        "folder":  "General",
                        "src":  "images/FENOGRECO OFERTA.png"
@@ -627,6 +632,11 @@
                        "src":  "images/L-ARGININA 500MG  90 CAPS. OFERTA.jpeg"
                    },
                    {
+                       "name":  "L-CARNITINA 1000MG  240 CAPS NUTRICOST OFERTA",
+                       "folder":  "General",
+                       "src":  "images/L-CARNITINA 1000MG  240 CAPS NUTRICOST OFERTA.jpeg"
+                   },
+                   {
                        "name":  "L-CARNITINA BEBIBLE OFERTA",
                        "folder":  "General",
                        "src":  "images/L-CARNITINA BEBIBLE OFERTA.jpeg"
@@ -765,6 +775,11 @@
                        "name":  "MINOXIDIL  60ML KIRLAND OFERTA",
                        "folder":  "General",
                        "src":  "images/MINOXIDIL  60ML KIRLAND OFERTA.jpeg"
+                   },
+                   {
+                       "name":  "MINOXIDIL CON BIOTINA SHAMPOO  500ML VELANTRISSE OFERTA",
+                       "folder":  "General",
+                       "src":  "images/MINOXIDIL CON BIOTINA SHAMPOO  500ML VELANTRISSE OFERTA.jpeg"
                    },
                    {
                        "name":  "MORINGA 500MG  90 CAPS. OFERTA",
