@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-07T23:34:49.0391676Z",
+    "generatedAt":  "2026-12-08T17:08:24.0607755Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS. OFERTA",
@@ -100,6 +100,11 @@
                        "name":  "ASHWAGANDHA AMERICANA OFERTA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA AMERICANA OFERTA.jpeg"
+                   },
+                   {
+                       "name":  "ASHWAGANDHA GOLÍ  60 GOMITAS OFERTA",
+                       "folder":  "General",
+                       "src":  "images/ASHWAGANDHA GOLÍ  60 GOMITAS OFERTA.jpeg"
                    },
                    {
                        "name":  "ASHWAGANDHA GOTAS OFERTA",
@@ -1070,6 +1075,11 @@
                        "name":  "VINAGRE DE MANZANA 500MG  90 CAPS. OFERTA",
                        "folder":  "General",
                        "src":  "images/VINAGRE DE MANZANA 500MG  90 CAPS. OFERTA.jpg"
+                   },
+                   {
+                       "name":  "VINAGRE DE MANZANA GOLÍ  60 GOMITAS OFERTA",
+                       "folder":  "General",
+                       "src":  "images/VINAGRE DE MANZANA GOLÍ  60 GOMITAS OFERTA.jpeg"
                    },
                    {
                        "name":  "VITAMINA A (RETINOL) OFERTA",
