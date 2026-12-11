@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-11T17:36:35.4135370Z",
+    "generatedAt":  "2026-12-11T17:52:13.3300730Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS. OFERTA",
@@ -697,6 +697,11 @@
                        "src":  "images/LUTEIN LUTIGOLD 40MG OFERTA.jpeg"
                    },
                    {
+                       "name":  "LYCOPENO 20MG  60 SOFTGELS PURITANS PRIDE OFERTA",
+                       "folder":  "General",
+                       "src":  "images/LYCOPENO 20MG  60 SOFTGELS PURITANS PRIDE OFERTA.jpeg"
+                   },
+                   {
                        "name":  "MACA OFERTA",
                        "folder":  "General",
                        "src":  "images/MACA OFERTA.png"
@@ -705,6 +710,11 @@
                        "name":  "MAGNESIO 3 EN 1 POLVO  300 GRAMOS ZEBORA OFERTA",
                        "folder":  "General",
                        "src":  "images/MAGNESIO 3 EN 1 POLVO  300 GRAMOS ZEBORA OFERTA.jpeg"
+                   },
+                   {
+                       "name":  "MAGNESIO COMPLEX 10 EN 1  120 CAPS. VITALIBRE OFERTA",
+                       "folder":  "General",
+                       "src":  "images/MAGNESIO COMPLEX 10 EN 1  120 CAPS. VITALIBRE OFERTA.jpeg"
                    },
                    {
                        "name":  "MAGNESIO EN POLVO CALM  453G SABOR FRAMBUESA Y LIMÓN NATURAL VITALITY OFERTA",
@@ -775,6 +785,11 @@
                        "name":  "MULTI COLÁGENO PÉPTIDOS POLVO CODE AGE  342GRM. OFERTA",
                        "folder":  "General",
                        "src":  "images/MULTI COLÁGENO PÉPTIDOS POLVO CODE AGE  342GRM. OFERTA.jpeg"
+                   },
+                   {
+                       "name":  "MULTICOLÁGENO PÉPTIDOS POLVO  1LB MCLOVEFY OFERTA",
+                       "folder":  "General",
+                       "src":  "images/MULTICOLÁGENO PÉPTIDOS POLVO  1LB MCLOVEFY OFERTA.jpeg"
                    },
                    {
                        "name":  "MULTIVITAMÍNICO MENS MULTI+TEST 150 TABS GAT SPORT OFERTA",
@@ -1050,6 +1065,11 @@
                        "name":  "ULTRA OMEGA 3 NOW X 90 OFERTA",
                        "folder":  "General",
                        "src":  "images/ULTRA OMEGA 3 NOW X 90 OFERTA.jpeg"
+                   },
+                   {
+                       "name":  "URO PROBIÓTICOS VAGINALES  60 CAPS. OFERTA",
+                       "folder":  "General",
+                       "src":  "images/URO PROBIÓTICOS VAGINALES  60 CAPS. OFERTA.jpeg"
                    },
                    {
                        "name":  "UÑA DE GATO OFERTA",
@@ -1375,6 +1395,11 @@
                        "name":  "CREATINA NUTREX 300  60 SERVIDAS OFERTA",
                        "folder":  "OFERTA CREATINAS Y PROTEINAS",
                        "src":  "images/OFERTA CREATINAS Y PROTEINAS/CREATINA NUTREX 300  60 SERVIDAS OFERTA.jpeg"
+                   },
+                   {
+                       "name":  "CREATINA PARA MUJERES  30 SOBRES EN POLVO YESNAP SABOR DURAZNO OFERTA",
+                       "folder":  "OFERTA CREATINAS Y PROTEINAS",
+                       "src":  "images/OFERTA CREATINAS Y PROTEINAS/CREATINA PARA MUJERES  30 SOBRES EN POLVO YESNAP SABOR DURAZNO OFERTA.jpeg"
                    },
                    {
                        "name":  "CREATINA RAW OFERTA",
