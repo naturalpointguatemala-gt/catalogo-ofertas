@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-14T22:04:34.6902444Z",
+    "generatedAt":  "2026-12-14T23:20:25.3100736Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS. OFERTA",
@@ -45,6 +45,11 @@
                        "name":  "AGUAJE COMPUESTO OFERTA",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO OFERTA.jpeg"
+                   },
+                   {
+                       "name":  "AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL OFERTA",
+                       "folder":  "General",
+                       "src":  "images/AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL OFERTA.jpeg"
                    },
                    {
                        "name":  "AGUAJE PERUANO 500MG  100 CAPS. OFERTA",
@@ -375,6 +380,11 @@
                        "name":  "DIENTE DE LEÓN OFERTA",
                        "folder":  "General",
                        "src":  "images/DIENTE DE LEÓN OFERTA.jpeg"
+                   },
+                   {
+                       "name":  "DRENAJE LINFÁTICO  90 CAPS NATURAL POINT OFERTA",
+                       "folder":  "General",
+                       "src":  "images/DRENAJE LINFÁTICO  90 CAPS NATURAL POINT OFERTA.jpeg"
                    },
                    {
                        "name":  "ELECTROLITROS LIMON OFERTA",
