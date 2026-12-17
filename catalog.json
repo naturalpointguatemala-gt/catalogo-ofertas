@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-17T00:07:10.3646051Z",
+    "generatedAt":  "2026-12-17T00:12:23.8972756Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS. OFERTA",
@@ -582,6 +582,11 @@
                        "src":  "images/JABÓN DE CÚRCUMA OFERTA.png"
                    },
                    {
+                       "name":  "JABÓN DE ROMERO OFERTA",
+                       "folder":  "General",
+                       "src":  "images/JABÓN DE ROMERO OFERTA.png"
+                   },
+                   {
                        "name":  "JENGIBRE OFERTA",
                        "folder":  "General",
                        "src":  "images/JENGIBRE OFERTA.png"
@@ -900,6 +905,11 @@
                        "name":  "P+ H-D SUP. VAGINALES DE ÁCIDO BÓRICO 600MG  24 UN. WOMEN OWNED OFERTA",
                        "folder":  "General",
                        "src":  "images/P+ H-D SUP. VAGINALES DE ÁCIDO BÓRICO 600MG  24 UN. WOMEN OWNED OFERTA.jpeg"
+                   },
+                   {
+                       "name":  "PASIFLORA COMPUESTA OFERTA",
+                       "folder":  "General",
+                       "src":  "images/PASIFLORA COMPUESTA OFERTA.jpeg"
                    },
                    {
                        "name":  "PASTILLERO OFERTA",
@@ -1225,6 +1235,11 @@
                        "name":  "ZINC OFERTA",
                        "folder":  "General",
                        "src":  "images/ZINC OFERTA.jpeg"
+                   },
+                   {
+                       "name":  "ZINC PARA HOMBRES 11 INGREDIENTES OFERTA",
+                       "folder":  "General",
+                       "src":  "images/ZINC PARA HOMBRES 11 INGREDIENTES OFERTA.jpeg"
                    },
                    {
                        "name":  "ZINC PICOLINATO 50MG  120 CAPS NOW OFERTA",
