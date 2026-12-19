@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-18T20:16:47.5303928Z",
+    "generatedAt":  "2026-12-19T17:04:36.2479744Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS. OFERTA",
@@ -222,6 +222,11 @@
                        "src":  "images/CASTAÑA DE INDIAS OFERTA.png"
                    },
                    {
+                       "name":  "CENTRUM KIDS   150 GOMITAS OFERTA",
+                       "folder":  "General",
+                       "src":  "images/CENTRUM KIDS   150 GOMITAS OFERTA.jpeg"
+                   },
+                   {
                        "name":  "CENTRUM MEN + 50 OFERTA",
                        "folder":  "General",
                        "src":  "images/CENTRUM MEN + 50 OFERTA.jpeg"
@@ -330,6 +335,16 @@
                        "name":  "COLÁGENO HIDROLIZADO CÁPSULAS OFERTA",
                        "folder":  "General",
                        "src":  "images/COLÁGENO HIDROLIZADO CÁPSULAS OFERTA.jpeg"
+                   },
+                   {
+                       "name":  "COLÁGENO PEPTIDOS  1LB VITAWEL OFERTA",
+                       "folder":  "General",
+                       "src":  "images/COLÁGENO PEPTIDOS  1LB VITAWEL OFERTA.jpeg"
+                   },
+                   {
+                       "name":  "COLÁGENO PEPTIDOS  30 SOBRES GDME NUTRI OFERTA",
+                       "folder":  "General",
+                       "src":  "images/COLÁGENO PEPTIDOS  30 SOBRES GDME NUTRI OFERTA.jpeg"
                    },
                    {
                        "name":  "COMPLEJO B 8 EN 1 20,000MCG GOTAS  60ML LENM OFERTA",
