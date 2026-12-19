@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-19T17:04:36.2479744Z",
+    "generatedAt":  "2026-12-19T17:08:59.6694186Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS. OFERTA",
@@ -45,11 +45,6 @@
                        "name":  "AGUAJE COMPUESTO OFERTA",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO OFERTA.jpeg"
-                   },
-                   {
-                       "name":  "AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL OFERTA",
-                       "folder":  "General",
-                       "src":  "images/AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL OFERTA.jpeg"
                    },
                    {
                        "name":  "AGUAJE PERUANO 500MG  100 CAPS. OFERTA",
@@ -432,9 +427,9 @@
                        "src":  "images/EXFOLIANTE DR MELAXIN  200ML OFERTA.jpeg"
                    },
                    {
-                       "name":  "FENOGRECO OFERTA",
+                       "name":  "FENOGRECO EXTRACTO 2000MG 60 CAPS. OFERTA",
                        "folder":  "General",
-                       "src":  "images/FENOGRECO OFERTA.png"
+                       "src":  "images/FENOGRECO EXTRACTO 2000MG 60 CAPS. OFERTA.jpeg"
                    },
                    {
                        "name":  "FIBRA OFERTA",
@@ -837,6 +832,11 @@
                        "src":  "images/NAC OFERTA.png"
                    },
                    {
+                       "name":  "NAD +  120 CAPS DOCTOR RECIPES OFERTA",
+                       "folder":  "General",
+                       "src":  "images/NAD +  120 CAPS DOCTOR RECIPES OFERTA.jpeg"
+                   },
+                   {
                        "name":  "NIACIN VITAMINA B3 NUTRICOST OFERTA",
                        "folder":  "General",
                        "src":  "images/NIACIN VITAMINA B3 NUTRICOST OFERTA.jpeg"
@@ -902,6 +902,11 @@
                        "src":  "images/OMEGA 3 ZEBORA OFERTA.jpeg"
                    },
                    {
+                       "name":  "OMEGA 369  90 CAPS LIMÓN NATURES WAY OFERTA",
+                       "folder":  "General",
+                       "src":  "images/OMEGA 369  90 CAPS LIMÓN NATURES WAY OFERTA.jpeg"
+                   },
+                   {
                        "name":  "ONE A DAY MENS 200 TABS OFERTA",
                        "folder":  "General",
                        "src":  "images/ONE A DAY MENS 200 TABS OFERTA.jpeg"
@@ -942,9 +947,9 @@
                        "src":  "images/PARCHES PARA ACNÉ  CAJA 330 UNIDADES LIVA CLEAN OFERTA.jpeg"
                    },
                    {
-                       "name":  "PASIFLORA COMPUESTA OFERTA",
+                       "name":  "PASIFLORA COMPUESTA 3,750MG  60 CAPS. OFERTA",
                        "folder":  "General",
-                       "src":  "images/PASIFLORA COMPUESTA OFERTA.jpeg"
+                       "src":  "images/PASIFLORA COMPUESTA 3,750MG  60 CAPS. OFERTA.jpeg"
                    },
                    {
                        "name":  "PASTILLERO OFERTA",
