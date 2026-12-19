@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-19T17:31:33.1374687Z",
+    "generatedAt":  "2026-12-19T18:01:16.9083573Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS. OFERTA",
@@ -215,6 +215,11 @@
                        "name":  "CASTAÑA DE INDIAS OFERTA",
                        "folder":  "General",
                        "src":  "images/CASTAÑA DE INDIAS OFERTA.png"
+                   },
+                   {
+                       "name":  "CENTRUM ADULTOS  200 TABS. OFERTA",
+                       "folder":  "General",
+                       "src":  "images/CENTRUM ADULTOS  200 TABS. OFERTA.jpeg"
                    },
                    {
                        "name":  "CENTRUM KIDS   150 GOMITAS OFERTA",
@@ -830,6 +835,11 @@
                        "name":  "NAD +  120 CAPS DOCTOR RECIPES OFERTA",
                        "folder":  "General",
                        "src":  "images/NAD +  120 CAPS DOCTOR RECIPES OFERTA.jpeg"
+                   },
+                   {
+                       "name":  "NAD LIPOSOMAL  60 SOFTGELS. OFERTA",
+                       "folder":  "General",
+                       "src":  "images/NAD LIPOSOMAL  60 SOFTGELS. OFERTA.jpeg"
                    },
                    {
                        "name":  "NIACIN VITAMINA B3 NUTRICOST OFERTA",
