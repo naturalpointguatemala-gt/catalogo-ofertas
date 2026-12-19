@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-19T19:23:53.3167691Z",
+    "generatedAt":  "2026-12-19T19:55:06.5147420Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS. OFERTA",
@@ -225,6 +225,11 @@
                        "name":  "CENTRUM KIDS   150 GOMITAS OFERTA",
                        "folder":  "General",
                        "src":  "images/CENTRUM KIDS   150 GOMITAS OFERTA.jpeg"
+                   },
+                   {
+                       "name":  "CENTRUM MEN  200 TABS. OFERTA",
+                       "folder":  "General",
+                       "src":  "images/CENTRUM MEN  200 TABS. OFERTA.jpeg"
                    },
                    {
                        "name":  "CENTRUM MEN + 50 OFERTA",
