@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-30T17:48:16.9565624Z",
+    "generatedAt":  "2026-12-30T17:51:04.1668685Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS. OFERTA",
@@ -180,6 +180,11 @@
                        "name":  "CALOSTRO OFERTA",
                        "folder":  "General",
                        "src":  "images/CALOSTRO OFERTA.jpeg"
+                   },
+                   {
+                       "name":  "CALÉNDULA 500MG  60 CAPS OFERTA",
+                       "folder":  "General",
+                       "src":  "images/CALÉNDULA 500MG  60 CAPS OFERTA.jpeg"
                    },
                    {
                        "name":  "CANDIDA CLEANSE  60 CAPS OFERTA",
