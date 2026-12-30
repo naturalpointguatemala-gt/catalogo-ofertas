@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-30T17:06:57.5948344Z",
+    "generatedAt":  "2026-12-30T17:48:16.9565624Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS. OFERTA",
@@ -77,9 +77,9 @@
                        "src":  "images/AJO SIN OLOR EXTRACTO OFERTA.jpeg"
                    },
                    {
-                       "name":  "ALA OFERTA",
+                       "name":  "ALA 600MG  60 CAPS. OFERTA",
                        "folder":  "General",
-                       "src":  "images/ALA OFERTA.jpeg"
+                       "src":  "images/ALA 600MG  60 CAPS. OFERTA.jpeg"
                    },
                    {
                        "name":  "ALCACHOFA OFERTA",
@@ -212,9 +212,9 @@
                        "src":  "images/CARTÍLAGO DE TIBURÓN 500MG  60 CAPS. OFERTA.jpeg"
                    },
                    {
-                       "name":  "CASTAÑA DE INDIAS OFERTA",
+                       "name":  "CASTAÑA DE INDIAS 500 MG  60 CAPS. OFERTA",
                        "folder":  "General",
-                       "src":  "images/CASTAÑA DE INDIAS OFERTA.png"
+                       "src":  "images/CASTAÑA DE INDIAS 500 MG  60 CAPS. OFERTA.jpeg"
                    },
                    {
                        "name":  "CENTRUM ADULTOS  200 TABS. OFERTA",
@@ -420,6 +420,11 @@
                        "name":  "ELECTROLITROS LIMON OFERTA",
                        "folder":  "General",
                        "src":  "images/ELECTROLITROS LIMON OFERTA.png"
+                   },
+                   {
+                       "name":  "ENZIMAS DE PAPAYA 500MG  90 CAPS. OFERTA",
+                       "folder":  "General",
+                       "src":  "images/ENZIMAS DE PAPAYA 500MG  90 CAPS. OFERTA.jpeg"
                    },
                    {
                        "name":  "EQUINÁCEA OFERTA",
@@ -1005,6 +1010,11 @@
                        "name":  "PROPÓLEO  60 CAPS. NUTRAMEDIX OFERTA",
                        "folder":  "General",
                        "src":  "images/PROPÓLEO  60 CAPS. NUTRAMEDIX OFERTA.jpeg"
+                   },
+                   {
+                       "name":  "PROSTAVITT 3000MG  90 CAPS OFERTA",
+                       "folder":  "General",
+                       "src":  "images/PROSTAVITT 3000MG  90 CAPS OFERTA.jpeg"
                    },
                    {
                        "name":  "REGALIZ RAÍZ 500MG  90 CAPS OFERTA",
